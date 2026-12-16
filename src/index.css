@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #D97757;
+  --color-success: #2E5A44;
+  --color-light-primary: #15422E;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #2E5A44;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #99462A;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDBD0;
+  --color-light-on-secondary-container: #5C1902;
+  --color-light-background: #F9FAF8;
+  --color-light-on-background: #191C1B;
+  --color-light-surface: #F9FAF8;
+  --color-light-on-surface: #191C1B;
+  --color-light-surface-variant: #DDE5DD;
+  --color-light-on-surface-variant: #414943;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F4F2;
+  --color-light-surface-container: #EDEEEC;
+  --color-light-surface-container-high: #E7E8E6;
+  --color-light-surface-container-highest: #E1E3E1;
+  --color-light-outline: #717973;
+  --color-light-outline-variant: #C1C9C1;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+
+  --font-display: "DM Sans", "Noto Sans TC", sans-serif;
+  --font-headline: "Noto Sans TC", "DM Sans", sans-serif;
+  --font-title: "Noto Sans TC", "DM Sans", sans-serif;
+  --font-body: "Noto Sans TC", "DM Sans", sans-serif;
+  --font-label: "Noto Sans TC", "DM Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hide scrollbars cleanly on horizontal chip scrollers while preserving touch scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

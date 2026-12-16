@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>食譜步驟與食材清單詳情 — GLOW &amp; FUEL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3c1f7b46a98b48ab===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97757',
+        'success': '#2E5A44',
+        'light-primary': '#15422E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2E5A44',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#99462A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBD0',
+        'light-on-secondary-container': '#5C1902',
+        'light-background': '#F9FAF8',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F9FAF8',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DDE5DD',
+        'light-on-surface-variant': '#414943',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F2',
+        'light-surface-container': '#EDEEEC',
+        'light-surface-container-high': '#E7E8E6',
+        'light-surface-container-highest': '#E1E3E1',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C1C9C1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#A2D1B5',
+        'dark-on-primary': '#073824',
+        'dark-primary-container': '#2E5A44',
+        'dark-on-primary-container': '#F4FFF6',
+        'dark-secondary': '#FFB59E',
+        'dark-on-secondary': '#5C1902',
+        'dark-secondary-container': '#7D3117',
+        'dark-on-secondary-container': '#FFEDE8',
+        'dark-background': '#111413',
+        'dark-on-background': '#E1E3E1',
+        'dark-surface': '#111413',
+        'dark-on-surface': '#E1E3E1',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C1C9C1',
+        'dark-surface-container-lowest': '#0C0F0E',
+        'dark-surface-container-low': '#191C1B',
+        'dark-surface-container': '#1D201F',
+        'dark-surface-container-high': '#282A2A',
+        'dark-surface-container-highest': '#333534',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"DM Sans"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Space+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col pb-24">
+
+    <!-- Top Contextual Header (matches shell padding & height) -->
+    <header class="px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../meals/NutritionMealsFilter.html" aria-label="返回營養餐點列表" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <span data-design-text-token="title-md" class="font-display text-title-md text-light-on-surface tracking-tight">GLOW &amp; FUEL</span>
+      </div>
+      <!-- COMPONENT: button-icon -->
+      <button id="saveRecipeBtn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="收藏此食譜" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span id="saveRecipeIcon" class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_border</span>
+      </button>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-xl">
+
+      <!-- Dish Hero & Title -->
+      <section aria-label="食譜主視覺" class="flex flex-col gap-gutter-lg">
+        <div class="aspect-[16/10] w-full rounded-xl overflow-hidden bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMfOZTVaoZW--Pr7HJKQfzVoKpz-QMg4e79h1eWSb4LosvW7b7lwXXKK8IZbtq8cqw8guqK6rRyqjqkcXJcQvRFD-o2EPp9dxiAxKQMhyDqVXQ29UsCvI7mwcvSXANo1OoZH2w4Mja4CkTrSgP54D4v_c9qMnL4wypuUEJvbU099MmOS0zYqPXCo9emO3Me65a1Rd4aiDbt__ZiDs8If92QVQw3rGjZQrlEbDRPLIKNyO5hlWzUbLiOI2QAufHgVc" alt="香煎鮭魚酪梨藜麥碗" class="w-full h-full object-cover" data-stitch-original-src="7f0acb654e4ed1ac===../../images/meal_lunch_salmon_poke.jpg">
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">LUNCH · 高蛋白增肌</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">15 分鐘</span>
+          </div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">香煎鮭魚酪梨藜麥碗</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            富含 Omega-3 的香煎鮭魚排搭配三色藜麥與酪梨，練舞與運動後的黃金修復餐。
+          </p>
+        </div>
+
+        <!-- Idol Cooking Note -->
+        <div class="bg-light-surface-container-low rounded-lg p-gutter-md flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDQ6Ojrc-l1bQ16MQlA_p_JzVvnPINN8iUhrjR_LHvejw6cGxg6G5UZO7f_JYMbV49Nr6-yMuKdqnTozzgtfSjbGmuIfUNxYYeL-aOpH4AC5dt3uK1F7oXw_BKvI5FfWZplHNehf6w8TDiNivibhRBwvtV5zdKDQWMXDYlbPNgtxlZ5p0Kw7s_FlXpoxzGAF4YGy3BL4RqEvGtpzVrNBPn9Nqk-EoO2-chyO9CUe7I6VoqJgQ" alt="恩奭頭像" class="w-11 h-11 rounded-full object-cover object-top shrink-0" data-stitch-original-src="549fa08caba076cc===../../uploads/smrookies_eunseok_profile_photo-64f991.webp">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">恩奭的料理小筆記</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">「乾鍋直接煎鮭魚就夠香了，擠一點新鮮檸檬汁更清爽！」</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-Column Macro Summary -->
+      <section aria-label="營養成分總覽" class="grid grid-cols-4 gap-gutter-sm items-stretch">
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+          <span data-design-text-token="title-md" class="font-display text-title-md text-light-secondary tabular-nums">490</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">kcal</span>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+          <span data-design-text-token="title-md" class="font-display text-title-md text-light-primary tabular-nums">36g</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">蛋白質</span>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+          <span data-design-text-token="title-md" class="font-display text-title-md text-light-on-surface tabular-nums">42g</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">碳水</span>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+          <span data-design-text-token="title-md" class="font-display text-title-md text-light-on-surface tabular-nums">18g</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">好脂肪</span>
+        </div>
+      </section>
+
+      <!-- Section 1: Ingredients with Serving Stepper -->
+      <section aria-label="食材清單" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">食材清單</h2>
+          <div class="flex items-center gap-gutter-sm">
+            <button id="servingMinus" type="button" aria-label="減少份數" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high inline-flex items-center justify-center transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+            </button>
+            <span id="servingLabel" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums min-w-14 text-center">1 人份</span>
+            <button id="servingPlus" type="button" aria-label="增加份數" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high inline-flex items-center justify-center transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <label class="flex items-center justify-between gap-gutter-md cursor-pointer">
+            <span class="flex items-center gap-gutter-md">
+              <input type="checkbox" class="w-5 h-5 rounded-sm text-light-primary focus:ring-light-primary border-light-outline-variant">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">鮭魚菲力（去刺）</span>
+            </span>
+            <span data-base="150" data-unit="g" data-design-text-token="label-sm" class="ing-qty font-label text-label-sm text-light-on-surface-variant tabular-nums">150 g</span>
+          </label>
+
+          <div class="border-t border-light-outline-variant"></div>
+
+          <label class="flex items-center justify-between gap-gutter-md cursor-pointer">
+            <span class="flex items-center gap-gutter-md">
+              <input type="checkbox" class="w-5 h-5 rounded-sm text-light-primary focus:ring-light-primary border-light-outline-variant">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">熟三色藜麥</span>
+            </span>
+            <span data-base="120" data-unit="g" data-design-text-token="label-sm" class="ing-qty font-label text-label-sm text-light-on-surface-variant tabular-nums">120 g</span>
+          </label>
+
+          <div class="border-t border-light-outline-variant"></div>
+
+          <label class="flex items-center justify-between gap-gutter-md cursor-pointer">
+            <span class="flex items-center gap-gutter-md">
+              <input type="checkbox" class="w-5 h-5 rounded-sm text-light-primary focus:ring-light-primary border-light-outline-variant">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">新鮮酪梨</span>
+            </span>
+            <span data-base="0.5" data-unit="顆" data-design-text-token="label-sm" class="ing-qty font-label text-label-sm text-light-on-surface-variant tabular-nums">0.5 顆</span>
+          </label>
+
+          <div class="border-t border-light-outline-variant"></div>
+
+          <label class="flex items-center justify-between gap-gutter-md cursor-pointer">
+            <span class="flex items-center gap-gutter-md">
+              <input type="checkbox" class="w-5 h-5 rounded-sm text-light-primary focus:ring-light-primary border-light-outline-variant">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">水煮毛豆仁</span>
+            </span>
+            <span data-base="40" data-unit="g" data-design-text-token="label-sm" class="ing-qty font-label text-label-sm text-light-on-surface-variant tabular-nums">40 g</span>
+          </label>
+
+          <div class="border-t border-light-outline-variant"></div>
+
+          <label class="flex items-center justify-between gap-gutter-md cursor-pointer">
+            <span class="flex items-center gap-gutter-md">
+              <input type="checkbox" class="w-5 h-5 rounded-sm text-light-primary focus:ring-light-primary border-light-outline-variant">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">綜合嫩葉生菜與櫻桃蘿蔔</span>
+            </span>
+            <span data-base="60" data-unit="g" data-design-text-token="label-sm" class="ing-qty font-label text-label-sm text-light-on-surface-variant tabular-nums">60 g</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Section 2: Step-by-Step Instructions -->
+      <section aria-label="料理步驟" class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">料理步驟</h2>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">STEP 01 · 備料調味</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              鮭魚菲力擦乾水分，兩面均勻撒上海鹽與現磨黑胡椒靜置 3 分鐘；酪梨切薄片、櫻桃蘿蔔切片備用。
+            </p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">STEP 02 · 乾煎鮭魚</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              不沾鍋中小火熱鍋（不需額外加油），魚皮朝下煎 4 分鐘至金黃酥脆，翻面再煎 3 分鐘即可起鍋。
+            </p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">STEP 03 · 組合能量碗</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              碗底鋪上溫熱的三色藜麥與綜合嫩葉，依序擺上鮭魚、酪梨片、毛豆仁與櫻桃蘿蔔。
+            </p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">STEP 04 · 清爽提味</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              淋上 1 大匙新鮮檸檬汁與少許特級初榨橄欖油，拌勻後即可享用！
+            </p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom CTA Bar -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">午餐 · 490 kcal</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">高蛋白 36g · 15 分鐘</span>
+      </div>
+      <!-- COMPONENT: button-primary -->
+      <a id="completeDishBtn" href="../progress/WeeklySyncProgress.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span id="completeDishLabel" data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">完成料理並打卡</span>
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const servingMinus = document.getElementById('servingMinus');
+      const servingPlus = document.getElementById('servingPlus');
+      const servingLabel = document.getElementById('servingLabel');
+      const qtyNodes = document.querySelectorAll('.ing-qty');
+      const completeDishBtn = document.getElementById('completeDishBtn');
+      const completeDishLabel = document.getElementById('completeDishLabel');
+      const saveRecipeBtn = document.getElementById('saveRecipeBtn');
+      const saveRecipeIcon = document.getElementById('saveRecipeIcon');
+
+      let servings = 1;
+
+      function updateServings(next) {
+        servings = Math.min(4, Math.max(1, next));
+        servingLabel.textContent = servings + ' 人份';
+        qtyNodes.forEach(function (node) {
+          const base = parseFloat(node.getAttribute('data-base'));
+          const unit = node.getAttribute('data-unit');
+          const val = base * servings;
+          const formatted = Number.isInteger(val) ? val.toString() : val.toFixed(1).replace(/\.0$/, '');
+          node.textContent = formatted + ' ' + unit;
+        });
+      }
+
+      servingMinus.addEventListener('click', function () {
+        updateServings(servings - 1);
+      });
+
+      servingPlus.addEventListener('click', function () {
+        updateServings(servings + 1);
+      });
+
+      completeDishBtn.addEventListener('click', function () {
+        completeDishBtn.setAttribute('data-done', 'true');
+        completeDishLabel.textContent = '已完成打卡';
+        completeDishBtn.classList.remove('bg-light-primary');
+        completeDishBtn.classList.add('bg-light-secondary');
+      });
+
+      saveRecipeBtn.addEventListener('click', function () {
+        const saved = saveRecipeBtn.getAttribute('aria-pressed') === 'true';
+        saveRecipeBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+        saveRecipeIcon.textContent = saved ? 'bookmark_border' : 'bookmark';
+        saveRecipeIcon.style.fontVariationSettings = saved ? "'FILL' 0" : "'FILL' 1";
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "GLOW & FUEL",
+  "description": "與恩奭一起擁有健康的身材 — 專為日常設計的偶像同步健康飲食指南、食譜清單與 7 日進度追蹤。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
