@@ -72,10 +72,10 @@ export interface ReminderOption {
 }
 
 export const IDOL_PORTRAIT_WELCOME =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBDQ6Ojrc-l1bQ16MQlA_p_JzVvnPINN8iUhrjR_LHvejw6cGxg6G5UZO7f_JYMbV49Nr6-yMuKdqnTozzgtfSjbGmuIfUNxYYeL-aOpH4AC5dt3uK1F7oXw_BKvI5FfWZplHNehf6w8TDiNivibhRBwvtV5zdKDQWMXDYlbPNgtxlZ5p0Kw7s_FlXpoxzGAF4YGy3BL4RqEvGtpzVrNBPn9Nqk-EoO2-chyO9CUe7I6VoqJgQ';
+  'https://images.unsplash.com/photo-1494390248081-4e521a5940db?w=1000&q=82&fm=jpg&fit=crop';
 
 export const IDOL_PORTRAIT_HERO =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBFhY-K3j8u4Jy0obxdJyKRPvuhPudrUgXa_4QlfN-eAjlYnO8W7oOFFP9IArWAJe6hAniwmaKdRBhOb7B5CwvxF1zjmrJcR-tZPlW4Q-Uo4Qmm1LXd6bRvaZioIpiNkbeQBMlP_MCIjK0rsJ7vaPi242uwBypUcreHinlypwvv5ex5OkRlCYdQNl3CmQnvziOJD9wSfYhp0JPFVTqZ5to43HGj8VydG1BHWKelEgd7-i8s0wXKNfw9I-M';
+  'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1000&q=82&fm=jpg&fit=crop';
 
 export const MEALS_DATA: MealItem[] = [
   {
@@ -94,7 +94,7 @@ export const MEALS_DATA: MealItem[] = [
     shortDescription: '無糖希臘優格搭新鮮藍莓與奇亞籽，早晨零負擔補充益生菌與膳食纖維。',
     detailDescription: '以高蛋白無糖希臘優格為基底，搭配低 GI 傳統燕麥片與抗氧化莓果，早晨 10 分鐘喚醒清爽代謝。',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCU1d3HZ3G4xw8Bau7BApOePmyBacInQeo84FWgV9KqIW9bd2ziCTFR1Ktxa7bkJumpjpLU7b3KEip2n7fW5tCrwHG87mgeBw5LXdFpmuC_786e2UjAI4ZUbqzoTnxUcH7FAq5vZYEDDeLWTYZiqljSegA7l3-sZFdv5lEhSMq39QTwkuePNXLMdUK2ubvASvU5ZvB3XWoSmUDU8RSvEjIUJsZCK32NUrcvwG5xcfCWGGUYySt0TJwhEA9hdvg3vJrvSHfv',
+      'https://images.unsplash.com/photo-1692071106919-01bc0b9b0919?w=1000&q=82&fm=jpg&fit=crop',
     idolNote: '「早上行程比較滿的時候，我會把燕麥先泡好，配藍莓跟無糖優格吃，清爽又很有精神。」',
     ingredients: [
       { id: 'yogurt', name: '無糖希臘優格', baseQty: 180, unit: 'g' },
@@ -142,7 +142,7 @@ export const MEALS_DATA: MealItem[] = [
     shortDescription: '富含 Omega-3 的香煎鮭魚排搭配三色藜麥與酪梨，練後修復首選。',
     detailDescription: '富含 Omega-3 的香煎鮭魚排搭配三色藜麥與酪梨，練舞與運動後的黃金修復餐。',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCMfOZTVaoZW--Pr7HJKQfzVoKpz-QMg4e79h1eWSb4LosvW7b7lwXXKK8IZbtq8cqw8guqK6rRyqjqkcXJcQvRFD-o2EPp9dxiAxKQMhyDqVXQ29UsCvI7mwcvSXANo1OoZH2w4Mja4CkTrSgP54D4v_c9qMnL4wypuUEJvbU099MmOS0zYqPXCo9emO3Me65a1Rd4aiDbt__ZiDs8If92QVQw3rGjZQrlEbDRPLIKNyO5hlWzUbLiOI2QAufHgVc',
+      'https://images.unsplash.com/photo-1561662702-2f299776c2f4?w=1000&q=82&fm=jpg&fit=crop',
     idolNote: '「乾鍋直接煎鮭魚就夠香了，擠一點新鮮檸檬汁更清爽！」',
     ingredients: [
       { id: 'salmon', name: '鮭魚菲力（去刺）', baseQty: 150, unit: 'g' },
@@ -190,7 +190,7 @@ export const MEALS_DATA: MealItem[] = [
     shortDescription: '低脂鮮蝦配烤地瓜丁與毛豆仁，清爽高蛋白同時兼顧優質複合碳水。',
     detailDescription: '去腸泥白蝦以少許蒜末快炒鎖住鮮甜，搭配蒸烤台農 57 號地瓜與雙色藜麥，提供持久穩定的訓練能量。',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBam4CZig-VtQP_bsuBO7eJfnT9Ktn81xVeLHa3yAFNz5JfcjGI5jiMOi0PTcmwh5UzuWjJfgGUC5xFGqp_BENL-cM47X8ogYy2IsWRa190wEzHVvChShzlxmf5bvz5YHUNvK5Vz1o-u7Yt6ZMPRMEVkZem2dxo9tQRxRRPttmOxt3IiswHOGjx__0JILPooH2P3xYT6zwTGn2SC-PIZC6xMvRaqSprQwWbcVdX0YQizq3RzggT2CRoHtXrdAHWQi5u',
+      'https://images.unsplash.com/photo-1636044990623-074abdf6e994?w=1000&q=82&fm=jpg&fit=crop',
     idolNote: '「地瓜的天然甜味搭配蒜香鮮蝦特別滿足，而且不會有油膩負擔。」',
     ingredients: [
       { id: 'shrimp', name: '鮮甜去殼白蝦仁', baseQty: 140, unit: 'g' },
@@ -238,7 +238,7 @@ export const MEALS_DATA: MealItem[] = [
     shortDescription: '舒肥香草雞胸配切片酪梨與綜合嫩葉，外帶通勤也能輕鬆吃得乾淨。',
     detailDescription: '選用低溫舒肥軟嫩雞胸肉搭配高纖全麥餅皮，包入綿密酪梨與爽脆蘿蔓，單手就能完食的高效率乾淨餐。',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDlGXl1jaWW3yeFJgnCH7f0e-JDQg7FONEM7sqIPUnayxkYQ4kGhMBCf2GbzibeTrW88VW9U-U7f3t8_dCr0b5EsXz3lCgumc0-sOHFF9BDdYBMPkmLcllqSJ8fnV9bOy5cEP7UksW26Fl1RdfVpNTSMRe_vwUwzzmSHjvC0W4iuvWLH62cyR-WiUyuOwRDYfflWckUyLSjQkF_28-pxCNGH_t9Ctbru-ZedK3iAJRs1hqCPaV8ZeEGgm3qWoB2Np0LIg',
+      'https://images.unsplash.com/photo-1666819615040-eff5e52c778a?w=1000&q=82&fm=jpg&fit=crop',
     idolNote: '「趕通告或出門前只剩十分鐘的話，全麥捲餅是最方便又能補足蛋白質的選擇。」',
     ingredients: [
       { id: 'chicken', name: '舒肥香草雞胸肉切片', baseQty: 120, unit: 'g' },
@@ -286,7 +286,7 @@ export const MEALS_DATA: MealItem[] = [
     shortDescription: '宇治抹茶粉融合無糖燕麥奶與植物蛋白，5 分鐘完成午後提神補給。',
     detailDescription: '零乳糖植物性高蛋白配方，將京都抹茶的回甘茶韻結合滑順無糖燕麥奶，午後練後迅速修復不脹氣。',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC-E1igVDYsvBdTTAplm9L-UPR6EOUXJ2hS8mKVemAED0GkHPEFUg9zc4F6190dmnXSj3KKiElzFR0PD2NG9A7q0Y3ECDkoqKWYhvXqb7CsvDYKun_j7xZjpRSBoajn_ag-FCfeYhyPSOaZsnXgY1U6tsIiWqc3mwfMU2WOujtvmxZCA5l-3XnCGCzpLaquMjcllzirFsN78B-XuHKU18gppFVKarUeGmSaXtnnhzWdMCNHvz3-x1mvlTYvClNOkvlDPqZhpQ',
+      'https://images.unsplash.com/photo-1717603545758-88cc454db69b?w=1000&q=82&fm=jpg&fit=crop',
     idolNote: '「下午容易疲倦的時候，用無糖燕麥奶打一杯冰抹茶蛋白飲，比喝含糖手搖飲舒服很多。」',
     ingredients: [
       { id: 'matcha', name: '無糖純宇治抹茶粉', baseQty: 4, unit: 'g' },
@@ -334,7 +334,7 @@ export const MEALS_DATA: MealItem[] = [
     shortDescription: '低脂植物蛋白搭配溫熱烤蘆筍與溏心蛋，夜間暖胃無負擔。',
     detailDescription: '夜間避免過多生冷蔬菜與高碳水，以溫熱炙烤綠蘆筍搭配滑嫩板豆腐與半熟溏心蛋，輕盈收尾一整天。',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBagyybLwFugMmIrQRG2BAyVs78h6Vlr3iKlJIg4ExDrMLsx1w4jcfqoky4X20HLft4yhS__oe2KRx7gwP2Jy2Tedo5fNe_2miclMlJ-QXO_3IXlyvVhzWY-rK2ZPo5OsGWSE7001RKi5ztPIx3dvtaFQIBmDvF9cYZrQBnNmrn6fI80uieVqfLuyTCJDNSeVLGQpHD5_PwvgUumbJjrufze0UQY0vpgkZLEHTOWFmzCtFCs4WFQYdDrOT94bYQvjE',
+      'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000&q=82&fm=jpg&fit=crop',
     idolNote: '「晚餐想吃得比較清淡但又要有滿足感，把蘆筍煎得微溫配味噌胡麻豆腐很剛好。」',
     ingredients: [
       { id: 'tofu', name: '非基改有機嫩板豆腐', baseQty: 180, unit: 'g' },
